@@ -1,0 +1,25 @@
+.kb-page{padding:28px 32px;overflow-y:auto;height:100vh}
+.kb-page-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px}
+.kb-page-header h1{font-size:26px;font-weight:800}
+.btn-add-article{padding:10px 20px;border:none;background:var(--accent);color:#fff;border-radius:var(--radius-md);font-size:14px;font-weight:600;cursor:pointer;transition:all var(--transition);display:flex;align-items:center;gap:6px}
+.btn-add-article:hover{background:var(--accent-light)}
+.btn-add-article .material-icons-round{font-size:18px}
+.kb-filters{display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap}
+.filter-btn{padding:7px 16px;border:1px solid var(--border);background:transparent;color:var(--text-secondary);border-radius:var(--radius-full);font-size:13px;font-weight:500;cursor:pointer;transition:all var(--transition)}
+.filter-btn:hover{border-color:var(--accent);color:var(--text-primary)}
+.filter-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.kb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.article-form-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.7);display:flex;align-items:center;justify-content:center;z-index:200}
+.article-form{background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius-xl);padding:32px;width:520px;max-width:90vw;animation:scaleIn 0.3s ease}
+.article-form h2{font-size:20px;font-weight:700;margin-bottom:24px}
+.form-group{margin-bottom:18px}
+.form-group label{display:block;font-size:12px;font-weight:600;color:var(--text-secondary);margin-bottom:6px;text-transform:uppercase;letter-spacing:0.5px}
+.form-group input,.form-group textarea,.form-group select{width:100%;padding:10px 14px;background:var(--bg-tertiary);border:1px solid var(--border);border-radius:var(--radius-md);color:var(--text-primary);font-size:14px;outline:none;transition:border var(--transition)}
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus{border-color:var(--accent)}
+.form-group textarea{height:100px;resize:vertical}
+.form-group select{appearance:none;padding-right:32px}
+.form-group select option{background:var(--bg-secondary)}
+.form-hint{font-size:11px;color:var(--text-muted);margin-top:4px}
+.form-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:24px}
+.kb-empty{text-align:center;padding:60px 20px;color:var(--text-muted)}
+.kb-empty .material-icons-round{font-size:56px;opacity:0.3;margin-bottom:12px}
