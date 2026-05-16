@@ -51,7 +51,7 @@ const ChatPage = () => {
         </div>
       </div>
       <div className="chat-main" style={{ flex: 1, display: 'flex', flexDirection: 'column', background: 'var(--bg-primary)' }}>
-        <div className="chat-header" style={{ padding: '16px', background: 'var(--bg-secondary)', backdropFilter: 'blur(24px)', WebkitBackdropFilter: 'blur(24px)', borderBottom: '1px solid var(--border)', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+        <div className="chat-header" style={{ padding: '16px', background: 'var(--bg-secondary)', borderBottom: '1px solid var(--border)', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
             <div className="avatar bot-avatar" style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'var(--accent)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
               <span className="material-icons-round" style={{ color: 'white', fontSize: '24px' }}>support_agent</span>
@@ -102,7 +102,7 @@ const ChatPage = () => {
 
           <div ref={chatEndRef} />
         </div>
-        <div className="chat-input-area" style={{ padding: '16px', background: 'var(--bg-secondary)', backdropFilter: 'blur(24px)', WebkitBackdropFilter: 'blur(24px)' }}>
+        <div className="chat-input-area" style={{ padding: '16px', background: 'var(--bg-secondary)' }}>
           <form onSubmit={handleSend} className="input-form" style={{ display: 'flex', gap: '12px' }}>
             <input 
               type="text" 

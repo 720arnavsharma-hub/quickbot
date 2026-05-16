@@ -24,7 +24,7 @@ const EscalationPage = () => {
   return (
     <div className="escalation-page" style={{ display: 'flex', height: '100vh', background: 'var(--bg-primary)' }}>
       {/* Left Pane: Ticket List */}
-      <div className="ticket-list-panel" style={{ width: '360px', borderRight: '1px solid var(--border)', background: 'var(--bg-secondary)', backdropFilter: 'blur(24px)', WebkitBackdropFilter: 'blur(24px)', display: 'flex', flexDirection: 'column' }}>
+      <div className="ticket-list-panel" style={{ width: '360px', borderRight: '1px solid var(--border)', background: 'var(--bg-secondary)', display: 'flex', flexDirection: 'column' }}>
         <div className="ticket-list-header" style={{ padding: '24px', borderBottom: '1px solid var(--border)' }}>
           <h2 style={{ margin: 0 }}>Escalation Queue</h2>
         </div>
@@ -82,7 +82,7 @@ const EscalationPage = () => {
           </div>
         ) : (
           <>
-            <div style={{ padding: '24px', background: 'var(--bg-secondary)', backdropFilter: 'blur(24px)', WebkitBackdropFilter: 'blur(24px)', borderBottom: '1px solid var(--border)', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+            <div style={{ padding: '24px', background: 'var(--bg-secondary)', borderBottom: '1px solid var(--border)', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
               <div>
                 <h3 style={{ margin: '0 0 8px 0' }}>Chat with {activeConv.userName}</h3>
                 <span style={{ fontSize: '13px', color: 'var(--text-secondary)' }}>Ticket: {activeTicket.id} | Priority: {activeTicket.priority}</span>
@@ -109,7 +109,7 @@ const EscalationPage = () => {
               <div ref={chatEndRef} />
             </div>
 
-            <div style={{ padding: '24px', background: 'var(--bg-secondary)', backdropFilter: 'blur(24px)', WebkitBackdropFilter: 'blur(24px)', borderTop: '1px solid var(--border)' }}>
+            <div style={{ padding: '24px', background: 'var(--bg-secondary)', borderTop: '1px solid var(--border)' }}>
               <form onSubmit={handleSend} style={{ display: 'flex', gap: '12px' }}>
                 <input 
                   type="text" 
